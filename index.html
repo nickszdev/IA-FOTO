@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+    <link rel="stylesheet" href="style.css"> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gasto na foto </title>
+</head>
+
+
+<body>
+    
+<div>
+    <h1> 📸 Gasto na foto </h1>
+    <p class="Topo"> Fotografe o comprovante. A IA anota para você. </p>
+    </div>
+
+  <div class="caixa-total">  
+    <P>Total Gasto</p>
+<h2 class="valor-total">R$ 0.00</h2>
+<p class="comprovantes"> 0 comprovantes lidos </p>
+
+</div>
+
+<label>
+    📃Toque para fotografar o comprovante
+<input type="file" class="foto"accept="image/*" capture="environment" capture="environment" onchange="lerFoto()"> 
+
+<!--  - capture="environment"  → no celular, abre direto a câmera traseira
+                             (no computador é ignorado)
+  - onchange="lerFoto()"   → quando a foto é escolhida, roda a função lerFoto() do script.js -->
+
+</label>
+
+<div class="lista"></div>
+
+ <script src="https://js.puter.com/v2/"></script>
+ <script src="script.js"></script>
+ 
+ 
+</body>
